@@ -1,0 +1,1 @@
+<center>![Yetibot](https://github.com/devth/yetibot/raw/master/img/yetibot_final.png?raw=true)</center>
