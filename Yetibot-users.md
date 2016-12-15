@@ -1,1 +1,1 @@
-- @devth at eBay
+- [@devth](@devth) at eBay
