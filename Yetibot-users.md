@@ -1,1 +1,1 @@
-- [@devth](https://github.com/devth) at eBay
+- [@devth](https://github.com/devth) - eBay
